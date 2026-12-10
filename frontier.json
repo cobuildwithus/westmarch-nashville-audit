@@ -1,0 +1,12 @@
+{
+  "slug": "nashville-audit",
+  "nodeId": "nashville-audit",
+  "title": "Nashville spending audit",
+  "shortLabel": "Nashville audit",
+  "question": "Where does Nashville's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-nashville-audit",
+  "benchmarkToolsSha": null
+}
